@@ -1,0 +1,32 @@
+Date,SKU,Product Name,Category,Quantity,Price,Revenue
+2026-01-01,HB-001,Luxury Bed Linen (King),Housekeeping,50,45.00,2250.00
+2026-01-08,HB-001,Luxury Bed Linen (King),Housekeeping,62,45.00,2790.00
+2026-01-15,HB-001,Luxury Bed Linen (King),Housekeeping,48,45.00,2160.00
+2026-01-22,HB-001,Luxury Bed Linen (King),Housekeeping,75,45.00,3375.00
+2026-01-29,HB-001,Luxury Bed Linen (King),Housekeeping,80,45.00,3600.00
+2026-01-01,FB-002,Premium Coffee Beans (1kg),F&B,20,35.00,700.00
+2026-01-08,FB-002,Premium Coffee Beans (1kg),F&B,25,35.00,875.00
+2026-01-15,FB-002,Premium Coffee Beans (1kg),F&B,30,35.00,1050.00
+2026-01-22,FB-002,Premium Coffee Beans (1kg),F&B,28,35.00,980.00
+2026-01-29,FB-002,Premium Coffee Beans (1kg),F&B,45,35.00,1575.00
+2026-01-01,TO-003,Organic Hand Wash (5L),Toiletries,10,25.00,250.00
+2026-01-08,TO-003,Organic Hand Wash (5L),Toiletries,12,25.00,300.00
+2026-01-15,TO-003,Organic Hand Wash (5L),Toiletries,15,25.00,375.00
+2026-01-22,TO-003,Organic Hand Wash (5L),Toiletries,8,25.00,200.00
+2026-01-29,TO-003,Organic Hand Wash (5L),Toiletries,20,25.00,500.00
+2026-01-01,HB-004,Cotton Towel Set,Housekeeping,100,20.00,2000.00
+2026-01-08,HB-004,Cotton Towel Set,Housekeeping,110,20.00,2200.00
+2026-01-15,HB-004,Cotton Towel Set,Housekeeping,95,20.00,1900.00
+2026-01-22,HB-004,Cotton Towel Set,Housekeeping,130,20.00,2600.00
+2026-01-29,HB-004,Cotton Towel Set,Housekeeping,140,20.00,2800.00
+2026-01-01,FB-005,Assorted Tea Bags (Box 100),F&B,15,15.00,225.00
+2026-01-08,FB-005,Assorted Tea Bags (Box 100),F&B,18,15.00,270.00
+2026-01-15,FB-005,Assorted Tea Bags (Box 100),F&B,22,15.00,330.00
+2026-01-22,FB-005,Assorted Tea Bags (Box 100),F&B,1-0,15.00,150.00
+2026-01-29,FB-005,Assorted Tea Bags (Box 100),F&B,25,15.00,375.00
+2026-01-01,MC-006,Eco-Friendly Cleaning Solution,Maintenance,5,60.00,300.00
+2026-01-08,MC-006,Eco-Friendly Cleaning Solution,Maintenance,7,60.00,420.00
+2026-01-15,MC-006,Eco-Friendly Cleaning Solution,Maintenance,4,60.00,240.00
+2026-01-22,MC-006,Eco-Friendly Cleaning Solution,Maintenance,10,60.00,600.00
+2026-01-29,MC-006,Eco-Friendly Cleaning Solution,Maintenance,12,60.00,720.00
+2026-01-29,SP-007,Smart Door Lock Battery,Maintenance,5,12.00,60.00
